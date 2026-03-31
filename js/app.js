@@ -16,6 +16,13 @@ const App = {
   },
 
   async loadData() {
+    // ใช้ inline data จาก data.js เป็นหลัก
+    if (window.CAMP_DATA && window.CAMP_DATA.length) {
+      this.campsites = window.CAMP_DATA;
+      this.blogPosts = window.BLOG_DATA || [];
+      this.categories = window.CAT_DATA || {};
+      return;
+    }
     try {
       const [campsRes, blogRes, catRes] = await Promise.all([
         fetch('data/campsites.json'), fetch('data/blog-posts.json'), fetch('data/categories.json')
@@ -24,10 +31,7 @@ const App = {
       this.blogPosts = await blogRes.json();
       this.categories = await catRes.json();
     } catch(e) {
-      console.warn('Fetch failed, using inline data');
-      this.campsites = window.CAMP_DATA || [];
-      this.blogPosts = window.BLOG_DATA || [];
-      this.categories = window.CAT_DATA || {};
+      console.warn('No data available');
     }
   },
 

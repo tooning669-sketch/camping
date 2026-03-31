@@ -11,15 +11,17 @@ const CampsiteDetail = {
   async init() {
     const slug = new URLSearchParams(window.location.search).get('id');
     if (!slug) { window.location.href = 'index.html'; return; }
-    try {
-      const res = await fetch('data/campsites.json');
-      const camps = await res.json();
-      const camp = camps.find(c => c.slug === slug);
-      if (!camp) { document.getElementById('loading').innerHTML = '<p>❌ ไม่พบที่พักนี้</p><a href="index.html" style="color:var(--green-600)">← กลับหน้าแรก</a>'; return; }
-      document.title = `${camp.name_th} | แคมป์ไทย`;
-      document.querySelector('meta[name="description"]')?.setAttribute('content', camp.content_body?.replace(/<[^>]*>/g,'').slice(0,160));
-      this.render(camp, camps);
-    } catch(e) { console.error(e); }
+    let camps = [];
+    if (window.CAMP_DATA && window.CAMP_DATA.length) {
+      camps = window.CAMP_DATA;
+    } else {
+      try { const res = await fetch('data/campsites.json'); camps = await res.json(); } catch(e) {}
+    }
+    const camp = camps.find(c => c.slug === slug);
+    if (!camp) { document.getElementById('loading').innerHTML = '<p>❌ ไม่พบที่พักนี้</p><a href="index.html" style="color:var(--green-600)">← กลับหน้าแรก</a>'; return; }
+    document.title = `${camp.name_th} | แคมป์ไทย`;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', camp.content_body?.replace(/<[^>]*>/g,'').slice(0,160));
+    this.render(camp, camps);
   },
 
   render(camp, allCamps) {
