@@ -1,0 +1,45 @@
+{
+  "types": [
+    { "id": "glamping", "label": "Glamping", "icon": "✨", "description": "แคมป์ปิ้งหรูหราสไตล์โรงแรม" },
+    { "id": "camping", "label": "ลานกางเต็นท์เอกชน", "icon": "⛺", "description": "ลานกางเต็นท์ของเอกชน มีสิ่งอำนวยความสะดวก" },
+    { "id": "national_park", "label": "อุทยานแห่งชาติ", "icon": "🏞️", "description": "ลานกางเต็นท์ในอุทยานแห่งชาติ" },
+    { "id": "rv", "label": "รถบ้าน / Campervan", "icon": "🚐", "description": "จุดจอดรถบ้านและ Campervan" }
+  ],
+  "provinces": [
+    { "id": "chiang-mai", "name": "เชียงใหม่", "region": "ภาคเหนือ", "campsite_count": 3 },
+    { "id": "nakhon-ratchasima", "name": "นครราชสีมา", "region": "ภาคอีสาน", "campsite_count": 3 },
+    { "id": "kanchanaburi", "name": "กาญจนบุรี", "region": "ภาคตะวันตก", "campsite_count": 1 },
+    { "id": "surat-thani", "name": "สุราษฎร์ธานี", "region": "ภาคใต้", "campsite_count": 1 },
+    { "id": "phetchabun", "name": "เพชรบูรณ์", "region": "ภาคเหนือ", "campsite_count": 1 },
+    { "id": "nakhon-pathom", "name": "นครปฐม", "region": "ภาคกลาง", "campsite_count": 1 }
+  ],
+  "atmospheres": [
+    { "id": "mountain", "label": "ภูเขา", "icon": "⛰️" },
+    { "id": "riverside", "label": "ริมน้ำ", "icon": "🏞️" },
+    { "id": "forest", "label": "ป่า", "icon": "🌲" },
+    { "id": "sea-of-mist", "label": "ทะเลหมอก", "icon": "☁️" }
+  ],
+  "facilities_icons": {
+    "ไฟฟ้า": "⚡",
+    "ห้องน้ำส่วนตัว": "🚿",
+    "ห้องน้ำสะอาด": "🚻",
+    "แอร์": "❄️",
+    "สระว่ายน้ำ": "🏊",
+    "ร้านอาหาร": "🍽️",
+    "Wi-Fi": "📶",
+    "คาเฟ่": "☕",
+    "จุดกางเต็นท์": "⛺",
+    "หมูกระทะ": "🥩",
+    "จุดชมวิว": "🌄",
+    "แพลอยน้ำ": "🛶",
+    "กิจกรรมผจญภัย": "🧗",
+    "ลานกิจกรรม": "🎪",
+    "ล่องแพ": "🚣",
+    "มินิบาร์": "🍷",
+    "จากุซซี่": "♨️",
+    "ลำธาร": "💧",
+    "จุดทำอาหาร": "🔥",
+    "ศูนย์บริการนักท่องเที่ยว": "ℹ️",
+    "สัญญาณมือถือ": "📱"
+  }
+}

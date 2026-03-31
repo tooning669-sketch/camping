@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แคมป์ไทย — ค้นหาลานกางเต็นท์และ Glamping ทั่วไทย</title>
+  <meta name="description" content="ค้นหาลานกางเต็นท์ ที่พัก Glamping และแคมป์ปิ้งที่ดีที่สุดในประเทศไทย พร้อมรีวิว ราคา และจองที่พักออนไลน์">
+  <meta name="keywords" content="ลานกางเต็นท์, Glamping, แคมป์ปิ้ง, ที่พัก, เต็นท์, ไทย, เขาใหญ่, เขาค้อ, เชียงใหม่">
+  <link rel="canonical" href="https://campthailand.com/">
+  <meta property="og:title" content="แคมป์ไทย — ค้นหาลานกางเต็นท์และ Glamping ทั่วไทย">
+  <meta property="og:description" content="รวมลานกางเต็นท์และ Glamping ที่ดีที่สุดในไทย พร้อมรีวิว ราคา จองออนไลน์">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "แคมป์ไทย",
+    "url": "https://campthailand.com",
+    "description": "ค้นหาลานกางเต็นท์และ Glamping ที่ดีที่สุดในประเทศไทย",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://campthailand.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="/" class="logo">
+        <span class="logo-icon">🏕️</span>
+        <span>แคมป์ไทย</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#categories">หมวดหมู่</a></li>
+        <li><a href="#all-camps">ที่พักทั้งหมด</a></li>
+        <li><a href="#blogs">บทความ</a></li>
+        <li><a href="#contact">ติดต่อเรา</a></li>
+      </ul>
+      <a href="#all-camps" class="nav-cta">🔍 ค้นหาที่พัก</a>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="เมนู">☰</button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✨ รวมที่พักแคมป์ปิ้งทั่วไทยกว่า 100+ แห่ง</div>
+      <h1>ค้นหา<span>ลานกางเต็นท์</span><br>และ Glamping ทั่วไทย</h1>
+      <p>รวมลานกางเต็นท์ ที่พัก Glamping และจุดแคมป์ปิ้งที่ดีที่สุดของไทย พร้อมรีวิวจริง ราคาจริง จองง่ายในคลิกเดียว</p>
+
+      <div class="search-box">
+        <div class="search-input-wrap">
+          <input type="text" id="hero-search" placeholder="ค้นหาจังหวัด, ชื่อที่พัก, บรรยากาศ..." aria-label="ค้นหาที่พัก">
+          <button class="search-btn" id="hero-search-btn">🔍 ค้นหา</button>
+        </div>
+        <div class="search-tags">
+          <span class="search-tag">เขาใหญ่</span>
+          <span class="search-tag">เชียงใหม่</span>
+          <span class="search-tag">ริมน้ำ</span>
+          <span class="search-tag">ทะเลหมอก</span>
+          <span class="search-tag">สัตว์เลี้ยง</span>
+          <span class="search-tag">Glamping</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="section" id="categories">
+    <div class="section-header">
+      <div class="section-label">หมวดหมู่</div>
+      <h2 class="section-title">เลือกสไตล์การพักผ่อนของคุณ</h2>
+      <p class="section-desc">ไม่ว่าจะชอบแคมป์แบบเรียบง่ายหรือหรูหรา เรามีให้ครบทุกสไตล์</p>
+    </div>
+    <div class="categories-grid">
+      <div class="cat-card" data-filter-type="glamping">
+        <div class="cat-icon">✨</div>
+        <div><h3>Glamping</h3><p>แคมป์ปิ้งหรูหราสไตล์โรงแรม</p></div>
+      </div>
+      <div class="cat-card" data-filter-type="camping">
+        <div class="cat-icon">⛺</div>
+        <div><h3>ลานกางเต็นท์เอกชน</h3><p>ลานกางเต็นท์พร้อมสิ่งอำนวยความสะดวก</p></div>
+      </div>
+      <div class="cat-card" data-filter-type="national_park">
+        <div class="cat-icon">🏞️</div>
+        <div><h3>อุทยานแห่งชาติ</h3><p>กางเต็นท์ในอุทยานธรรมชาติ</p></div>
+      </div>
+      <div class="cat-card" data-filter-type="all">
+        <div class="cat-icon">🌟</div>
+        <div><h3>ดูทั้งหมด</h3><p>แสดงที่พักทุกประเภท</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED ===== -->
+  <section class="section" id="featured">
+    <div class="section-header">
+      <div class="section-label">แนะนำ</div>
+      <h2 class="section-title">ที่พักยอดนิยม ⭐</h2>
+      <p class="section-desc">คัดสรรที่พักที่ได้รับความนิยมสูงสุดจากนักท่องเที่ยว</p>
+    </div>
+    <div class="camps-grid" id="featured-grid"></div>
+  </section>
+
+  <!-- ===== ALL CAMPS ===== -->
+  <section class="section" id="all-camps">
+    <div class="section-header">
+      <div class="section-label">สำรวจ</div>
+      <h2 class="section-title">ที่พักทั้งหมด</h2>
+      <p class="section-desc">เลือกที่พักที่ใช่สำหรับทริปถัดไปของคุณ</p>
+    </div>
+    <div class="camps-grid" id="all-camps-grid"></div>
+  </section>
+
+  <!-- ===== BLOG ===== -->
+  <section class="section" id="blogs">
+    <div class="section-header">
+      <div class="section-label">บทความ</div>
+      <h2 class="section-title">เรื่องเล่ารอบกองไฟ 🔥</h2>
+      <p class="section-desc">เรื่องราว ทริปแนะนำ และเคล็ดลับสำหรับสายแคมป์</p>
+    </div>
+    <div class="blogs-grid" id="blogs-grid"></div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <h2>🏕️ พร้อมออกเดินทางหรือยัง?</h2>
+    <p>ค้นหาและจองที่พักแคมป์ปิ้งที่ใช่สำหรับคุณ ตอนนี้เลย</p>
+    <a href="#hero" class="cta-btn">เริ่มค้นหาที่พัก →</a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div>
+        <h4>🏕️ แคมป์ไทย</h4>
+        <p>แพลตฟอร์มรวมลานกางเต็นท์ ที่พัก Glamping และจุดแคมป์ปิ้งทั่วประเทศไทย ช่วยให้คุณค้นหาและจองที่พักท่ามกลางธรรมชาติได้ง่ายขึ้น</p>
+      </div>
+      <div>
+        <h4>หมวดหมู่</h4>
+        <ul>
+          <li><a href="#">ลานกางเต็นท์</a></li>
+          <li><a href="#">Glamping</a></li>
+          <li><a href="#">อุทยานแห่งชาติ</a></li>
+          <li><a href="#">รถบ้าน / Campervan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>จังหวัดยอดนิยม</h4>
+        <ul>
+          <li><a href="#">เชียงใหม่</a></li>
+          <li><a href="#">นครราชสีมา (เขาใหญ่)</a></li>
+          <li><a href="#">กาญจนบุรี</a></li>
+          <li><a href="#">เพชรบูรณ์ (เขาค้อ)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>เกี่ยวกับเรา</h4>
+        <ul>
+          <li><a href="#">เกี่ยวกับแคมป์ไทย</a></li>
+          <li><a href="#">ติดต่อโฆษณา</a></li>
+          <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+          <li><a href="#">ข้อกำหนดการใช้งาน</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 แคมป์ไทย (CampThailand) — All rights reserved. Made with ❤️ for camping lovers.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

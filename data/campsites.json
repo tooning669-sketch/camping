@@ -1,0 +1,222 @@
+[
+  {
+    "id": "lala-mukha-khao-yai",
+    "name": "Lala Mukha Tented Resort",
+    "name_th": "ลาลามูก้า เต็นท์ รีสอร์ท เขาใหญ่",
+    "slug": "lala-mukha-khao-yai",
+    "location": { "province": "นครราชสีมา", "province_en": "nakhon-ratchasima", "district": "ปากช่อง", "area_label": "เขาใหญ่", "lat": 14.5291, "lng": 101.3835 },
+    "type": "glamping", "type_label": "Glamping",
+    "atmosphere": ["ภูเขา", "ป่า"],
+    "price_range": { "min": 3500, "max": 12000 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำส่วนตัว", "แอร์", "สระว่ายน้ำ", "ร้านอาหาร", "Wi-Fi"],
+    "pet_friendly": false, "rating": 4.7, "review_count": 328, "featured": true,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "https://www.booking.com/hotel/th/lala-mukha-tented-resort.html" },
+    "gear_affiliate_links": [
+      { "name": "เก้าอี้แคมป์ปิ้ง Naturehike", "platform": "shopee", "url": "https://shopee.co.th", "price": 890 },
+      { "name": "โคมไฟ LED แคมป์ปิ้ง", "platform": "lazada", "url": "https://lazada.co.th", "price": 350 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1510312305653-8ed496efae75?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1537905569824-f89f14cceb68?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>Lala Mukha Tented Resort เขาใหญ่ เป็นที่พักสไตล์ Glamping ระดับพรีเมียม ตั้งอยู่ใจกลางธรรมชาติเขาใหญ่ จ.นครราชสีมา</p><p>ด้วยเต็นท์สไตล์ซาฟารีบูติกที่ตกแต่งอย่างหรูหรา พร้อมสิ่งอำนวยความสะดวกครบครัน ทั้งสระว่ายน้ำ ร้านอาหาร และกิจกรรมท่ามกลางป่าเขา</p><p>ที่นี่เป็นหนึ่งใน Glamping ที่ดีที่สุดของไทย เหมาะกับคู่รักและครอบครัวที่ต้องการพักผ่อนท่ามกลางธรรมชาติอย่างหรูหรา</p>",
+    "highlights": ["วิวภูเขาสวยงาม 360 องศา", "เต็นท์หรูหราสไตล์ซาฟารีแอฟริกา", "สระว่ายน้ำวิวภูเขา", "ใกล้อุทยานแห่งชาติเขาใหญ่"]
+  },
+  {
+    "id": "the-birders-lodge",
+    "name": "The Birder's Lodge",
+    "name_th": "เดอะ เบิร์ดเดอร์ส ลอดจ์",
+    "slug": "the-birders-lodge",
+    "location": { "province": "นครราชสีมา", "province_en": "nakhon-ratchasima", "district": "ปากช่อง", "area_label": "เขาใหญ่", "lat": 14.4456, "lng": 101.3967 },
+    "type": "camping", "type_label": "ลานกางเต็นท์เอกชน",
+    "atmosphere": ["ภูเขา", "ป่า"],
+    "price_range": { "min": 800, "max": 4500 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำสะอาด", "ร้านอาหาร", "จุดกางเต็นท์", "ลานกิจกรรม"],
+    "pet_friendly": true, "rating": 4.5, "review_count": 215, "featured": true,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "เต็นท์ Naturehike Cloud Up 2", "platform": "shopee", "url": "https://shopee.co.th", "price": 2990 },
+      { "name": "ถุงนอน Sleeping Bag", "platform": "lazada", "url": "https://lazada.co.th", "price": 699 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1537905569824-f89f14cceb68?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>The Birder's Lodge เป็นที่พักสไตล์ธรรมชาติย่านเขาใหญ่ มีทั้งเต็นท์กระโจม บ้านต้นไม้ และลานกางเต็นท์ส่วนตัว</p><p>บรรยากาศร่มรื่นเหมาะกับครอบครัว สัตว์เลี้ยงเข้าได้ มีกิจกรรมดูนกและเดินป่า เป็นจุดหมายปลายทางของคนรักธรรมชาติ</p>",
+    "highlights": ["สัตว์เลี้ยงเข้าได้", "บ้านต้นไม้สุดเก๋", "จุดดูนกกว่า 200 ชนิด", "บรรยากาศอบอุ่นเหมือนบ้าน"]
+  },
+  {
+    "id": "elephant-hills-khao-sok",
+    "name": "Elephant Hills",
+    "name_th": "เอเลเฟ่นท์ ฮิลส์ เขาสก",
+    "slug": "elephant-hills-khao-sok",
+    "location": { "province": "สุราษฎร์ธานี", "province_en": "surat-thani", "district": "พนม", "area_label": "เขาสก", "lat": 8.9167, "lng": 98.5290 },
+    "type": "glamping", "type_label": "Glamping",
+    "atmosphere": ["ป่า", "ริมน้ำ"],
+    "price_range": { "min": 5500, "max": 18000 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำส่วนตัว", "ร้านอาหาร", "แพลอยน้ำ", "กิจกรรมผจญภัย"],
+    "pet_friendly": false, "rating": 4.8, "review_count": 512, "featured": true,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "เสื้อกันฝน Outdoor", "platform": "shopee", "url": "https://shopee.co.th", "price": 590 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>Elephant Hills เป็นผู้บุกเบิก Luxury Glamping ในประเทศไทย ตั้งอยู่ในอุทยานแห่งชาติเขาสก จ.สุราษฎร์ธานี</p><p>มีทั้งแคมป์บนบกและแพลอยน้ำกลางเขื่อนเชี่ยวหลาน พร้อมกิจกรรมล่องเรือ ดูช้างป่า และเดินป่าเขาสก</p>",
+    "highlights": ["แพ Glamping ลอยน้ำกลางเขื่อน", "ผู้บุกเบิก Glamping ในไทย", "ดูช้างป่าในธรรมชาติ", "เดินป่าเขาสกมรดกโลก"]
+  },
+  {
+    "id": "campville-khao-kho",
+    "name": "The Campville",
+    "name_th": "เดอะ แคมป์วิลล์ เขาค้อ",
+    "slug": "campville-khao-kho",
+    "location": { "province": "เพชรบูรณ์", "province_en": "phetchabun", "district": "เขาค้อ", "area_label": "เขาค้อ", "lat": 16.5469, "lng": 101.0581 },
+    "type": "glamping", "type_label": "Glamping",
+    "atmosphere": ["ภูเขา", "ทะเลหมอก"],
+    "price_range": { "min": 2800, "max": 8000 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำส่วนตัว", "จุดชมวิว", "คาเฟ่", "จุดกางเต็นท์"],
+    "pet_friendly": false, "rating": 4.6, "review_count": 189, "featured": true,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "แจ็คเก็ตกันหนาว", "platform": "shopee", "url": "https://shopee.co.th", "price": 1590 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>The Campville เขาค้อ เป็นที่พัก Glamping บนยอดเขาค้อ จ.เพชรบูรณ์ โดดเด่นด้วยวิวทะเลหมอก 360 องศา</p><p>ในช่วงหน้าหนาวจะเห็นทะเลหมอกที่สวยงามจนลืมหายใจ มีทั้งเต็นท์ Glamping และจุดกางเต็นท์ส่วนตัว</p>",
+    "highlights": ["วิวทะเลหมอก 360 องศา", "อากาศเย็นสบายตลอดปี", "จุดถ่ายรูปสุดอลังการ", "คาเฟ่บนภูเขา"]
+  },
+  {
+    "id": "hintok-river-camp",
+    "name": "Hintok River Camp",
+    "name_th": "หินตก ริเวอร์ แคมป์",
+    "slug": "hintok-river-camp",
+    "location": { "province": "กาญจนบุรี", "province_en": "kanchanaburi", "district": "ไทรโยค", "area_label": "ไทรโยค", "lat": 14.2338, "lng": 98.8475 },
+    "type": "glamping", "type_label": "Glamping",
+    "atmosphere": ["ริมน้ำ", "ป่า"],
+    "price_range": { "min": 4200, "max": 9500 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำส่วนตัว", "ร้านอาหาร", "สระว่ายน้ำ", "ล่องแพ"],
+    "pet_friendly": false, "rating": 4.6, "review_count": 276, "featured": false,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "ตะเกียง LED แคมป์ปิ้ง", "platform": "shopee", "url": "https://shopee.co.th", "price": 450 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1510312305653-8ed496efae75?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1487730116645-74489c95b41b?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>Hintok River Camp ตั้งอยู่ริมแม่น้ำแควน้อย จ.กาญจนบุรี เป็นที่พักสไตล์ซาฟารีเต็นท์ท่ามกลางป่าเขา</p><p>มีประวัติศาสตร์เชื่อมโยงกับทางรถไฟสายมรณะ บรรยากาศเงียบสงบ เหมาะกับคู่รักและครอบครัว</p>",
+    "highlights": ["ริมแม่น้ำแควน้อย", "เต็นท์สไตล์ซาฟารีย้อนยุค", "ใกล้ทางรถไฟสายมรณะ", "สระว่ายน้ำกลางป่า"]
+  },
+  {
+    "id": "norden-glamping-chiang-mai",
+    "name": "Norden Glamping",
+    "name_th": "นอร์เดน แกลมปิ้ง เชียงใหม่",
+    "slug": "norden-glamping-chiang-mai",
+    "location": { "province": "เชียงใหม่", "province_en": "chiang-mai", "district": "เมือง", "area_label": "ห้วยแก้ว", "lat": 18.8048, "lng": 98.9533 },
+    "type": "glamping", "type_label": "Glamping",
+    "atmosphere": ["ภูเขา", "ป่า"],
+    "price_range": { "min": 4500, "max": 15000 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำส่วนตัว", "แอร์", "มินิบาร์", "จากุซซี่"],
+    "pet_friendly": false, "rating": 4.9, "review_count": 156, "featured": true,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "กล้องส่องทางไกล", "platform": "shopee", "url": "https://shopee.co.th", "price": 1990 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1487730116645-74489c95b41b?w=800&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1510312305653-8ed496efae75?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>Norden Glamping เชียงใหม่ เป็นที่พัก Glamping สไตล์ Bubble ใส ตั้งอยู่บนเนินเขาย่านห้วยแก้ว</p><p>มีวิวป่าไม้รอบด้าน บรรยากาศโรแมนติกเหมาะกับคู่รัก ตกแต่งสไตล์มินิมอลสวยงาม พร้อมจากุซซี่ส่วนตัว</p>",
+    "highlights": ["เต็นท์กระจกใส Bubble Dome", "วิวป่าไม้ 360 องศา", "บรรยากาศโรแมนติกสุดๆ", "จากุซซี่ส่วนตัวในเต็นท์"]
+  },
+  {
+    "id": "jumtla-campiness",
+    "name": "Jumtla Campiness",
+    "name_th": "จำทลา แคมป์ปิเนส",
+    "slug": "jumtla-campiness",
+    "location": { "province": "นครปฐม", "province_en": "nakhon-pathom", "district": "เมือง", "area_label": "ริมแม่น้ำท่าจีน", "lat": 13.8196, "lng": 100.0641 },
+    "type": "camping", "type_label": "ลานกางเต็นท์เอกชน",
+    "atmosphere": ["ริมน้ำ"],
+    "price_range": { "min": 1200, "max": 5500 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำสะอาด", "คาเฟ่", "จุดกางเต็นท์", "หมูกระทะ"],
+    "pet_friendly": true, "rating": 4.4, "review_count": 342, "featured": false,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "เตาแก๊สพกพา Kovea", "platform": "shopee", "url": "https://shopee.co.th", "price": 1490 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>Jumtla Campiness บูติกแคมป์ริมแม่น้ำท่าจีน จ.นครปฐม ที่พักสไตล์สโลว์ไลฟ์ใกล้กรุงเทพฯ เดินทางสะดวก</p><p>มีทั้งลานกางเต็นท์ เต็นท์พร้อมอยู่ และคาเฟ่ริมน้ำ บรรยากาศชิลล์ๆ สัตว์เลี้ยงเข้าได้</p>",
+    "highlights": ["ใกล้กรุงเทพฯ แค่ 1 ชม.", "สัตว์เลี้ยงเข้าได้", "บรรยากาศสโลว์ไลฟ์ริมน้ำ", "มีหมูกระทะให้"]
+  },
+  {
+    "id": "the-bush-camp-chiang-mai",
+    "name": "The Bush Camp",
+    "name_th": "เดอะ บุช แคมป์ เชียงใหม่",
+    "slug": "the-bush-camp-chiang-mai",
+    "location": { "province": "เชียงใหม่", "province_en": "chiang-mai", "district": "แม่แตง", "area_label": "แม่แตง", "lat": 19.12, "lng": 98.94 },
+    "type": "camping", "type_label": "ลานกางเต็นท์เอกชน",
+    "atmosphere": ["ภูเขา", "ป่า", "ริมน้ำ"],
+    "price_range": { "min": 600, "max": 3000 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำสะอาด", "จุดกางเต็นท์", "ลำธาร", "จุดทำอาหาร"],
+    "pet_friendly": true, "rating": 4.5, "review_count": 198, "featured": false,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "เต็นท์ 3-4 คน Vidalido", "platform": "shopee", "url": "https://shopee.co.th", "price": 2490 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1537905569824-f89f14cceb68?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>The Bush Camp ลานกางเต็นท์สไตล์ Eco ท่ามกลางป่าเขาแม่แตง เชียงใหม่ มีลำธารไหลผ่าน อากาศเย็นสบาย</p><p>เน้นความยั่งยืนและกลมกลืนกับธรรมชาติ เหมาะกับสายแคมป์ปิ้งตัวจริง สัตว์เลี้ยงเข้าได้</p>",
+    "highlights": ["ราคาเริ่มต้นแค่ 600 บาท", "สัตว์เลี้ยงเข้าได้", "ลำธารไหลผ่านแคมป์", "Eco-Friendly ใกล้ชิดธรรมชาติ"]
+  },
+  {
+    "id": "doi-inthanon-campsite",
+    "name": "ลานกางเต็นท์ดอยอินทนนท์",
+    "name_th": "ลานกางเต็นท์ดอยอินทนนท์",
+    "slug": "doi-inthanon-campsite",
+    "location": { "province": "เชียงใหม่", "province_en": "chiang-mai", "district": "จอมทอง", "area_label": "ดอยอินทนนท์", "lat": 18.5874, "lng": 98.4868 },
+    "type": "national_park", "type_label": "อุทยานแห่งชาติ",
+    "atmosphere": ["ภูเขา", "ทะเลหมอก", "ป่า"],
+    "price_range": { "min": 30, "max": 225 },
+    "facilities": ["ห้องน้ำสะอาด", "จุดกางเต็นท์", "ศูนย์บริการนักท่องเที่ยว"],
+    "pet_friendly": false, "rating": 4.3, "review_count": 856, "featured": false,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "เต็นท์กันหนาว Naturehike", "platform": "shopee", "url": "https://shopee.co.th", "price": 3490 },
+      { "name": "ถุงนอนกันหนาว -5°C", "platform": "shopee", "url": "https://shopee.co.th", "price": 1590 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>ลานกางเต็นท์ดอยอินทนนท์ จุดสูงสุดของประเทศไทย มีลานกางเต็นท์หลายจุด</p><p>ในช่วงหน้าหนาวอุณหภูมิลงต่ำถึง 0 องศา ทะเลหมอกสวยงาม เป็นจุดหมายปลายทางของสายแคมป์</p>",
+    "highlights": ["จุดสูงสุดของประเทศไทย", "อุณหภูมิหนาวจัดในหน้าหนาว", "ทะเลหมอกสวยงาม", "ค่ากางเต็นท์เริ่มแค่ 30 บาท"]
+  },
+  {
+    "id": "marasca-glamping-khao-yai",
+    "name": "Marasca Glamping",
+    "name_th": "มาราสก้า แกลมปิ้ง เขาใหญ่",
+    "slug": "marasca-glamping-khao-yai",
+    "location": { "province": "นครราชสีมา", "province_en": "nakhon-ratchasima", "district": "ปากช่อง", "area_label": "เขาใหญ่", "lat": 14.51, "lng": 101.37 },
+    "type": "glamping", "type_label": "Glamping",
+    "atmosphere": ["ภูเขา", "ป่า"],
+    "price_range": { "min": 3200, "max": 7500 },
+    "facilities": ["ไฟฟ้า", "ห้องน้ำส่วนตัว", "แอร์", "คาเฟ่", "สระว่ายน้ำ"],
+    "pet_friendly": false, "rating": 4.5, "review_count": 143, "featured": false,
+    "affiliate_links": { "trip": "https://atth.me/001jzw0029no", "booking": "" },
+    "gear_affiliate_links": [
+      { "name": "ผ้าห่มแคมป์ปิ้ง Fleece", "platform": "shopee", "url": "https://shopee.co.th", "price": 390 }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1510312305653-8ed496efae75?w=800&h=500&fit=crop"
+    ],
+    "content_body": "<p>Marasca Glamping เขาใหญ่ ที่พักสไตล์ Glamping เปิดใหม่ย่านเขาใหญ่ ตกแต่งสไตล์มินิมอลสวยงาม</p><p>มีสระว่ายน้ำและคาเฟ่ บรรยากาศท่ามกลางป่าเขาเขียวขจี ถ่ายรูปสวยทุกมุม</p>",
+    "highlights": ["เปิดใหม่สไตล์มินิมอล", "สระว่ายน้ำสวย", "คาเฟ่ในแคมป์", "ถ่ายรูปสวยทุกมุม"]
+  }
+]
